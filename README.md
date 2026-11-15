@@ -32,10 +32,6 @@
 
 ### Environment & Interaction
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/a53a72ce-aa5f-4a99-ab8c-03c7614bd01b" width="680" alt="MedEnv environment connecting a doctor agent to patient and examiner simulators, guideline retrieval and vision tools.">
-</p>
-
 | Component | Role |
 |---|---|
 | Patient simulator | Answers questions about history, symptoms and personal observations. |
